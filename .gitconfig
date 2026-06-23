@@ -1,0 +1,7 @@
+[user]
+	name = Aminaibms
+	email = sitiaminahibrahim04@gmail.com
+[init]
+	defaultBranch = main
+[pull]
+	rebase = false
